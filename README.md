@@ -15,5 +15,8 @@ A curated list of open-access datasets, policy documents, and research tools for
 - **Tools**: Stata/R scripts for educational inequality analysis.
 - **Policies**: Collection of recent higher education reforms.
 
+## 🛠 Research Tools
+- [Superhighway EdTech Research Agent](https://superhighway.walls.sh/guides/edtech-research-agent) - Open-source Python tutorial for an agent that gathers live web data on the education technology market — funding flows, efficacy evidence, and district procurement patterns — and synthesizes it into a structured JSON briefing with evidence-base ratings. Useful for education economics and management researchers tracking sector investment and adoption trends. Free API key with a free tier.
+
 ## 🤝 Contribution
 Welcome to submit an Issue or PR to add more resources!
